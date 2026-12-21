@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Country Explorer</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="brand">
+      <img src="assets/logo.svg" alt="Country Explorer logo" class="logo">
+      <span>Country Explorer</span>
+    </a>
+  </header>
+
+  <main class="container">
+    <section class="filters" aria-label="Filter countries">
+      <div class="filter">
+        <label for="searchInput">Search by Country Name</label>
+        <input type="search" id="searchInput" placeholder="Enter a country name" autocomplete="off">
+      </div>
+
+      <div class="filter">
+        <label for="regionSelect">Select a Region</label>
+        <select id="regionSelect">
+          <option value="">All Regions</option>
+          <option value="Africa">Africa</option>
+          <option value="Americas">America</option>
+          <option value="Antarctic">Antarctic</option>
+          <option value="Asia">Asia</option>
+          <option value="Europe">Europe</option>
+          <option value="Oceania">Oceania</option>
+        </select>
+      </div>
+
+      <div class="filter">
+        <label for="populationInput">Search by Population</label>
+        <input type="text" id="populationInput" inputmode="numeric" placeholder="Minimum population" autocomplete="off">
+        <small id="populationHint" class="hint"></small>
+      </div>
+    </section>
+
+    <p id="errorMessage" class="error-message" role="alert" hidden></p>
+    <p id="status" class="status" role="status">Loading countries…</p>
+
+    <section id="countryGrid" class="country-grid" aria-live="polite"></section>
+
+    <div class="show-more-wrap">
+      <button type="button" id="showMoreButton" class="show-more" hidden>Show More</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

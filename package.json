@@ -1,0 +1,20 @@
+{
+  "name": "country-explorer-rest-api",
+  "version": "1.0.0",
+  "description": "Country Explorer Node.js Application",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js -e ejs,js,css,html,jpg,png,scss",
+    "serve": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "rest-countries",
+    "country-explorer"
+  ],
+  "author": "Mbafor Joshua Foghang",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
